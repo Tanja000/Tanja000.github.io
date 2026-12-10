@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lila Pause – Android App Studio · Tanja Reize</title>
-  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp – smarte Apps für Finanzen, Mobilität, Outdoor &amp; KI." />
-  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp, Finanzen App, KI Spar-App, MVV App München, Spritpreis App, Hofladen Finder, SEC Insider App" />
+  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay &amp; WarmUp – smarte Apps für Finanzen, Mobilität, Outdoor &amp; KI." />
+  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay, WarmUp, Finanzen App, KI Spar-App, MVV App München, SEC Insider App" />
   <meta name="author" content="Tanja Reize – Lila Pause" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://lilapauseapps.space/" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lila Pause · Android App Studio" />
   <meta property="og:title" content="Lila Pause – Smarte native Android-Apps · Tanja Reize" />
-  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor &amp; KI: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
+  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor &amp; KI: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay &amp; WarmUp." />
   <meta property="og:url" content="https://lilapauseapps.space/" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:locale:alternate" content="en_US" />
@@ -26,7 +26,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lila Pause – Android App Studio · Tanja Reize" />
-  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor &amp; Finanzen: SaveIQ, CoolDown, WhaleRadar, MingaGo, SpritRadar &amp; mehr." />
+  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor &amp; Finanzen: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay &amp; WarmUp." />
   <meta name="twitter:image" content="https://lilapauseapps.space/assets/playstore/developer-header-4096x2304.jpg" />
 
   <!-- Structured Data (JSON-LD) for Google Search -->
@@ -91,14 +91,6 @@
           {
             "@type": "SoftwareApplication",
             "position": 4,
-            "name": "ErzeugerDirekt",
-            "operatingSystem": "Android",
-            "applicationCategory": "LifestyleApplication",
-            "author": { "@id": "https://lilapauseapps.space/#person" }
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 5,
             "name": "MingaGo",
             "operatingSystem": "Android",
             "applicationCategory": "TravelApplication",
@@ -108,7 +100,7 @@
           },
           {
             "@type": "SoftwareApplication",
-            "position": 6,
+            "position": 5,
             "name": "SeizeTheWay",
             "operatingSystem": "Android",
             "applicationCategory": "TravelApplication",
@@ -118,15 +110,7 @@
           },
           {
             "@type": "SoftwareApplication",
-            "position": 7,
-            "name": "SpritRadar",
-            "operatingSystem": "Android",
-            "applicationCategory": "NavigationApplication",
-            "author": { "@id": "https://lilapauseapps.space/#person" }
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 8,
+            "position": 6,
             "name": "WarmUp",
             "operatingSystem": "Android",
             "applicationCategory": "LifestyleApplication",
@@ -1913,16 +1897,10 @@
           <span class="dot-live"></span>
           <span data-i18n="statLive"><strong>Live</strong> im Google Play Store</span>
         </div>
-        <div class="stat-pill">
-          <span class="dot-testing"></span>
-          <span data-i18n="statTesting"><strong>In Testing</strong> · Weitere Releases folgen</span>
-        </div>
       </div>
 
       <div class="filter-bar" id="filterBar">
         <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">Alle Apps</button>
-        <button type="button" class="filter-btn" data-filter="live" data-i18n="filterLive">Live im Play Store</button>
-        <button type="button" class="filter-btn" data-filter="testing" data-i18n="filterTesting">In Testing</button>
         <button type="button" class="filter-btn" data-filter="finance" data-i18n="filterFinance">Finanzen</button>
         <button type="button" class="filter-btn" data-filter="mobility" data-i18n="filterMobility">Mobilität &amp; Reisen</button>
         <button type="button" class="filter-btn" data-filter="lifestyle" data-i18n="filterLifestyle">Alltag &amp; Natur</button>
@@ -2206,39 +2184,6 @@
         }
       },
       {
-        id: 'erzeugerdirekt',
-        name: 'ErzeugerDirekt',
-        packageId: 'de.erzeugerdirekt.app',
-        status: 'testing',
-        group: 'lifestyle',
-        icon: 'assets/icons/erzeugerdirekt.png',
-        featureDe: 'assets/features/erzeugerdirekt-de.png',
-        featureEn: 'assets/features/erzeugerdirekt-en.png',
-        category: { de: 'Regional & Bio', en: 'Local & Organic' },
-        tagline: {
-          de: 'Hofläden, 24/7-Regiomaten, Bio-Märkte & Saisonkalender',
-          en: 'Farm Shops, 24/7 Vending Machines & Seasonal Calendar'
-        },
-        description: {
-          de: 'Frisch vom Feld direkt auf deinen Tisch: Entdecke regionale Hofläden, rund um die Uhr geöffnete Regiomaten und Bio-Erzeuger in deiner Umgebung – inklusive praktischem Saisonkalender mit Kochideen.',
-          en: 'Fresh from local farms to your table: Discover nearby farm shops, 24/7 regional vending machines, and organic markets — complete with a seasonal produce calendar and cooking ideas.'
-        },
-        features: {
-          de: [
-            'Filter für Hofläden, 24/7-Automaten, 100% Bio & „Jetzt geöffnet“',
-            'Detailinfos zu Produkten, Zahlungsarten & Öffnungszeiten',
-            'Interaktiver Saisonkalender für Gemüse, Obst, Kräuter & Pilze',
-            'Merkliste & saisonale / festliche Empfehlungen'
-          ],
-          en: [
-            'Filter by farm shops, 24/7 vending machines, organic & open now',
-            'Details on available products, payment methods & opening hours',
-            'Seasonal produce calendar for vegetables, fruit, herbs & mushrooms',
-            'Bookmarks & curated seasonal cooking highlights'
-          ]
-        }
-      },
-      {
         id: 'mingago',
         name: 'MingaGo',
         packageId: 'de.mingago.app',
@@ -2301,39 +2246,6 @@
             'Live discovery via OpenStreetMap, Wikipedia & event feeds',
             'Interactive map, elevation profile & 1-click Google Maps export',
             'Offline-ready local tour archive with no account required'
-          ]
-        }
-      },
-      {
-        id: 'spritradar',
-        name: 'SpritRadar',
-        packageId: 'com.lilapause.spritradar',
-        status: 'testing',
-        group: 'mobility',
-        icon: 'assets/icons/spritradar.png',
-        featureDe: 'assets/features/spritradar-de.png',
-        featureEn: 'assets/features/spritradar-en.png',
-        category: { de: 'Auto & Mobilität', en: 'Auto & Mobility' },
-        tagline: {
-          de: 'Günstigste Tankstellen auf der Route inkl. Umweg-Rechner',
-          en: 'Cheapest Fuel Stations on Your Route with Detour Calculator'
-        },
-        description: {
-          de: 'Lohnt sich der Umweg wirklich? SpritRadar verrechnet deinen Fahrzeugverbrauch und deine Tankmenge automatisch mit den Umwegkosten und zeigt dir deine echte Netto-Ersparnis in Euro – auf Basis von Echtzeitdaten.',
-          en: 'Is the detour actually worth it? SpritRadar factors in your car’s fuel consumption and tank volume against detour distance to calculate your true net savings in Euro using real-time prices.'
-        },
-        features: {
-          de: [
-            'Echtzeitpreise (Super E10, E5, Diesel) alle 5 Min. via Tankerkönig / MTS-K',
-            'Ehrlicher Umweg- & Verbrauchsrechner mit Netto-Ersparnis in Euro',
-            'Historische 24h-Preis-Ampel (Rot / Gelb / Grün) für optimales Timing',
-            'Routenkarte & 1-Klick-Navigation direkt mit Google Maps'
-          ],
-          en: [
-            'Real-time fuel prices (E10, E5, Diesel) updated every 5 min (MTS-K)',
-            'Integrated detour & consumption calculator showing true net savings',
-            '24-hour historical price traffic light (Red / Yellow / Green)',
-            'Interactive route map & 1-click navigation in Google Maps'
           ]
         }
       },
@@ -2695,42 +2607,6 @@
           ]
         }
       },
-      erzeugerdirekt: {
-        tabs: { de: ['Karte', 'Saison', 'Festlich', 'Merkliste'], en: ['Map', 'Season', 'Festive', 'Saved'] },
-        icons: ['🚜', '🥕', '✨', '🔖'],
-        sections: {
-          de: [
-            { tag: 'Hofläden & 24/7-Regiomaten', cards: [
-              { title: '🥛 Bio-Hofbauer Huber', badge: 'Jetzt offen', sub: '24/7-Automat · Rohmilch, Eier, Käse · Bar & Karte', bar: 90 },
-              { title: '🍎 Obstgut Starnberg', badge: '100% Bio', sub: 'Eigene Ernte · 3,4 km entfernt', bar: 72 }
-            ]},
-            { tag: 'Saisonkalender · November', cards: [
-              { title: '🥬 Grünkohl, Feldsalat & Kürbis', badge: 'Hochsaison', sub: 'Inkl. schneller Kochideen für regionale Küche', bar: 86 }
-            ]},
-            { tag: 'Festliche Empfehlungen', cards: [
-              { title: '🎄 Winter- & Feiertags-Specials', badge: 'Regional', sub: 'Kuratiert nach aktuellem Monat', bar: 68 }
-            ]},
-            { tag: 'Deine Merkliste', cards: [
-              { title: '⭐ 5 gespeicherte Erzeuger', badge: 'Offline', sub: 'Öffnungszeiten & Zahlungsarten immer griffbereit', bar: 80 }
-            ]}
-          ],
-          en: [
-            { tag: 'Farm Shops & 24/7 Vending', cards: [
-              { title: '🥛 Organic Farm Huber', badge: 'Open now', sub: '24/7 Vending · Raw milk, eggs, cheese · Cash & Card', bar: 90 },
-              { title: '🍎 Orchard Starnberg', badge: '100% Bio', sub: 'Local harvest · 3.4 km away', bar: 72 }
-            ]},
-            { tag: 'Seasonal Calendar · November', cards: [
-              { title: '🥬 Kale, Lamb’s Lettuce & Pumpkin', badge: 'Peak Season', sub: 'Includes quick seasonal cooking ideas', bar: 86 }
-            ]},
-            { tag: 'Festive Highlights', cards: [
-              { title: '🎄 Winter & Holiday Picks', badge: 'Local', sub: 'Curated for the current month', bar: 68 }
-            ]},
-            { tag: 'Saved Bookmarks', cards: [
-              { title: '⭐ 5 Saved Farms', badge: 'Offline', sub: 'Opening hours & payment methods always ready', bar: 80 }
-            ]}
-          ]
-        }
-      },
       mingago: {
         tabs: { de: ['Abfahrten', 'Routen', 'Störungen', 'Favoriten'], en: ['Departures', 'Routes', 'Alerts', 'Saved'] },
         icons: ['🚇', '🎙️', '⚠️', '⭐'],
@@ -2799,42 +2675,6 @@
             ]},
             { tag: 'Local Tour Archive', cards: [
               { title: '📝 6 Saved Tours', badge: 'No Cloud', sub: 'With personal notes — 100% local & private', bar: 95 }
-            ]}
-          ]
-        }
-      },
-      spritradar: {
-        tabs: { de: ['Preise', 'Umweg', 'Ampel', 'Route'], en: ['Prices', 'Detour', 'Timing', 'Route'] },
-        icons: ['⛽', '💶', '🚦', '🧭'],
-        sections: {
-          de: [
-            { tag: 'Echtzeitpreise (MTS-K)', cards: [
-              { title: 'Jet Landsberger Str.', badge: '1,68⁹ € E10', sub: 'Aktualisiert vor 2 Min · 1,8 km Umweg', bar: 92 },
-              { title: 'Aral Autobahn-Nähe', badge: '1,79⁹ € E10', sub: 'Direkt auf der Route · Kein Umweg', bar: 55 }
-            ]},
-            { tag: 'Ehrlicher Umweg-Rechner', cards: [
-              { title: '💶 Echte Netto-Ersparnis: +4,12 €', badge: 'Lohnt sich!', sub: '45 L Tank · 6,5 L/100 km · Umwegkosten bereits abgezogen', bar: 88 }
-            ]},
-            { tag: '24h-Preis-Ampel', cards: [
-              { title: '🟢 Grünes Zeitfenster: 19:00 – 21:00', badge: 'Optimal', sub: 'Historisch günstigste Tankzeit des Tages', bar: 85 }
-            ]},
-            { tag: '1-Klick-Navigation', cards: [
-              { title: '🧭 Direkt zu Jet Landsberger Str.', badge: 'Starten', sub: 'Übergabe an Google Maps', bar: 95 }
-            ]}
-          ],
-          en: [
-            { tag: 'Real-Time Prices (MTS-K)', cards: [
-              { title: 'Jet Landsberger Str.', badge: '€1.68⁹ E10', sub: 'Updated 2 min ago · 1.8 km detour', bar: 92 },
-              { title: 'Aral Highway Exit', badge: '€1.79⁹ E10', sub: 'Right on your route · 0 km detour', bar: 55 }
-            ]},
-            { tag: 'True Detour Calculator', cards: [
-              { title: '💶 Net Savings: +€4.12', badge: 'Worth it!', sub: '45 L fill-up · 6.5 L/100 km · Detour cost subtracted', bar: 88 }
-            ]},
-            { tag: '24h Price Traffic Light', cards: [
-              { title: '🟢 Green Window: 19:00 – 21:00', badge: 'Best Time', sub: 'Historically cheapest time to refuel today', bar: 85 }
-            ]},
-            { tag: '1-Click Navigation', cards: [
-              { title: '🧭 Route to Jet Landsberger Str.', badge: 'Start', sub: 'Handoff to Google Maps', bar: 95 }
             ]}
           ]
         }
