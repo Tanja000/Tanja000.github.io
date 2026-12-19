@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lila Pause – Android App Studio · Tanja Reize</title>
-  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp – smarte Apps für Finanzen, Mobilität, Outdoor &amp; KI." />
-  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay, SpritRadar, WarmUp, Finanzen App, KI Spar-App, MVV App München, Spritpreis App, SEC Insider App" />
+  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp – smarte Apps für Finanzen, Mobilität, Outdoor &amp; KI." />
+  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp, Finanzen App, KI Spar-App, MVV App München, Spritpreis App, Hofladen Finder, SEC Insider App" />
   <meta name="author" content="Tanja Reize – Lila Pause" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://lilapauseapps.space/" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lila Pause · Android App Studio" />
   <meta property="og:title" content="Lila Pause – Smarte native Android-Apps · Tanja Reize" />
-  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor &amp; KI: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
+  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor &amp; KI: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
   <meta property="og:url" content="https://lilapauseapps.space/" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:locale:alternate" content="en_US" />
@@ -26,7 +26,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lila Pause – Android App Studio · Tanja Reize" />
-  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor &amp; Finanzen: SaveIQ, CoolDown, WhaleRadar, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
+  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor &amp; Finanzen: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
   <meta name="twitter:image" content="https://lilapauseapps.space/assets/playstore/developer-header-4096x2304.jpg" />
 
   <!-- Structured Data (JSON-LD) for Google Search -->
@@ -125,6 +125,16 @@
             "operatingSystem": "Android",
             "applicationCategory": "NavigationApplication",
             "url": "https://play.google.com/store/apps/details?id=com.lilapause.spritradar",
+            "author": { "@id": "https://lilapauseapps.space/#person" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 8,
+            "name": "ErzeugerDirekt",
+            "operatingSystem": "Android",
+            "applicationCategory": "LifestyleApplication",
+            "url": "https://play.google.com/store/apps/details?id=de.erzeugerdirekt.app",
             "author": { "@id": "https://lilapauseapps.space/#person" },
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
           }
@@ -2194,6 +2204,39 @@
         }
       },
       {
+        id: 'erzeugerdirekt',
+        name: 'ErzeugerDirekt',
+        packageId: 'de.erzeugerdirekt.app',
+        status: 'live',
+        group: 'lifestyle',
+        icon: 'assets/icons/erzeugerdirekt.png',
+        featureDe: 'assets/features/erzeugerdirekt-de.png',
+        featureEn: 'assets/features/erzeugerdirekt-en.png',
+        category: { de: 'Regional & Bio', en: 'Local & Organic' },
+        tagline: {
+          de: 'Hofläden, 24/7-Regiomaten, Bio-Märkte & Saisonkalender',
+          en: 'Farm Shops, 24/7 Vending Machines & Seasonal Calendar'
+        },
+        description: {
+          de: 'Frisch vom Feld direkt auf deinen Tisch: Entdecke regionale Hofläden, rund um die Uhr geöffnete Regiomaten und Bio-Erzeuger in deiner Umgebung – inklusive praktischem Saisonkalender mit Kochideen.',
+          en: 'Fresh from local farms to your table: Discover nearby farm shops, 24/7 regional vending machines, and organic markets — complete with a seasonal produce calendar and cooking ideas.'
+        },
+        features: {
+          de: [
+            'Filter für Hofläden, 24/7-Automaten, 100% Bio & „Jetzt geöffnet“',
+            'Detailinfos zu Produkten, Zahlungsarten & Öffnungszeiten',
+            'Interaktiver Saisonkalender für Gemüse, Obst, Kräuter & Pilze',
+            'Merkliste & saisonale / festliche Empfehlungen'
+          ],
+          en: [
+            'Filter by farm shops, 24/7 vending machines, organic & open now',
+            'Details on available products, payment methods & opening hours',
+            'Seasonal produce calendar for vegetables, fruit, herbs & mushrooms',
+            'Bookmarks & curated seasonal cooking highlights'
+          ]
+        }
+      },
+      {
         id: 'mingago',
         name: 'MingaGo',
         packageId: 'de.mingago.app',
@@ -2646,6 +2689,42 @@
             ]},
             { tag: 'Turn-by-Turn Navigation', cards: [
               { title: '🧭 3 min walk', badge: 'Go', sub: '1-tap handoff to your maps app', bar: 95 }
+            ]}
+          ]
+        }
+      },
+      erzeugerdirekt: {
+        tabs: { de: ['Karte', 'Saison', 'Festlich', 'Merkliste'], en: ['Map', 'Season', 'Festive', 'Saved'] },
+        icons: ['🚜', '🥕', '✨', '🔖'],
+        sections: {
+          de: [
+            { tag: 'Hofläden & 24/7-Regiomaten', cards: [
+              { title: '🥛 Bio-Hofbauer Huber', badge: 'Jetzt offen', sub: '24/7-Automat · Rohmilch, Eier, Käse · Bar & Karte', bar: 90 },
+              { title: '🍎 Obstgut Starnberg', badge: '100% Bio', sub: 'Eigene Ernte · 3,4 km entfernt', bar: 72 }
+            ]},
+            { tag: 'Saisonkalender · Dezember', cards: [
+              { title: '🥬 Grünkohl, Feldsalat & Kürbis', badge: 'Hochsaison', sub: 'Inkl. schneller Kochideen für regionale Küche', bar: 86 }
+            ]},
+            { tag: 'Festliche Empfehlungen', cards: [
+              { title: '🎄 Winter- & Feiertags-Specials', badge: 'Regional', sub: 'Kuratiert nach aktuellem Monat', bar: 68 }
+            ]},
+            { tag: 'Deine Merkliste', cards: [
+              { title: '⭐ 5 gespeicherte Erzeuger', badge: 'Offline', sub: 'Öffnungszeiten & Zahlungsarten immer griffbereit', bar: 80 }
+            ]}
+          ],
+          en: [
+            { tag: 'Farm Shops & 24/7 Vending', cards: [
+              { title: '🥛 Organic Farm Huber', badge: 'Open now', sub: '24/7 Vending · Raw milk, eggs, cheese · Cash & Card', bar: 90 },
+              { title: '🍎 Orchard Starnberg', badge: '100% Bio', sub: 'Local harvest · 3.4 km away', bar: 72 }
+            ]},
+            { tag: 'Seasonal Calendar · December', cards: [
+              { title: '🥬 Kale, Lamb’s Lettuce & Pumpkin', badge: 'Peak Season', sub: 'Includes quick seasonal cooking ideas', bar: 86 }
+            ]},
+            { tag: 'Festive Highlights', cards: [
+              { title: '🎄 Winter & Holiday Picks', badge: 'Local', sub: 'Curated for the current month', bar: 68 }
+            ]},
+            { tag: 'Saved Bookmarks', cards: [
+              { title: '⭐ 5 Saved Farms', badge: 'Offline', sub: 'Opening hours & payment methods always ready', bar: 80 }
             ]}
           ]
         }
