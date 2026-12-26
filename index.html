@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lila Pause – Android App Studio · Tanja Reize</title>
-  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp – smarte Apps für Finanzen, Mobilität, Outdoor &amp; KI." />
-  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp, Finanzen App, KI Spar-App, MVV App München, Spritpreis App, Hofladen Finder, SEC Insider App" />
+  <meta name="description" content="Entdecke native Android-Apps von Lila Pause (Tanja Reize) aus München: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp &amp; ReleasePilot – smarte Apps für Finanzen, Mobilität, Outdoor, KI &amp; Entwickler." />
+  <meta name="keywords" content="Lila Pause, Tanja Reize, Android Apps, Android App Studio München, Google Play Apps, SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp, ReleasePilot, Finanzen App, KI Spar-App, MVV App München, Spritpreis App, SEC Insider App, Google Play Release Planer" />
   <meta name="author" content="Tanja Reize – Lila Pause" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://lilapauseapps.space/" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lila Pause · Android App Studio" />
   <meta property="og:title" content="Lila Pause – Smarte native Android-Apps · Tanja Reize" />
-  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor &amp; KI: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
+  <meta property="og:description" content="Native Android-Apps für Finanzen, Mobilität, Outdoor, KI &amp; Entwickler: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp &amp; ReleasePilot." />
   <meta property="og:url" content="https://lilapauseapps.space/" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:locale:alternate" content="en_US" />
@@ -26,7 +26,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lila Pause – Android App Studio · Tanja Reize" />
-  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor &amp; Finanzen: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar &amp; WarmUp." />
+  <meta name="twitter:description" content="Smarte native Android-Apps für Alltag, Mobilität, Outdoor, Finanzen &amp; Entwickler: SaveIQ, CoolDown, WhaleRadar, ErzeugerDirekt, MingaGo, SeizeTheWay, SpritRadar, WarmUp &amp; ReleasePilot." />
   <meta name="twitter:image" content="https://lilapauseapps.space/assets/playstore/developer-header-4096x2304.jpg" />
 
   <!-- Structured Data (JSON-LD) for Google Search -->
@@ -135,6 +135,16 @@
             "operatingSystem": "Android",
             "applicationCategory": "LifestyleApplication",
             "url": "https://play.google.com/store/apps/details?id=de.erzeugerdirekt.app",
+            "author": { "@id": "https://lilapauseapps.space/#person" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 9,
+            "name": "ReleasePilot",
+            "operatingSystem": "Android",
+            "applicationCategory": "DeveloperApplication",
+            "url": "https://play.google.com/store/apps/details?id=de.lilapause.releasepilot",
             "author": { "@id": "https://lilapauseapps.space/#person" },
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
           }
@@ -2400,6 +2410,39 @@
             'Weekly CFTC COT institutional flows & personal ticker watchlist'
           ]
         }
+      },
+      {
+        id: 'releasepilot',
+        name: 'ReleasePilot',
+        packageId: 'de.lilapause.releasepilot',
+        status: 'live',
+        group: 'developer',
+        icon: 'assets/icons/releasepilot.png',
+        featureDe: 'assets/features/releasepilot-de.png',
+        featureEn: 'assets/features/releasepilot-en.png',
+        category: { de: 'Developer & Release-Planer', en: 'Developer & Release Planner' },
+        tagline: {
+          de: 'Dein App-Workflow für Google Play & AdMob',
+          en: 'Your App Workflow for Google Play & AdMob'
+        },
+        description: {
+          de: 'Strukturiert planen, abhaken & sicher launchen: ReleasePilot begleitet Android-Entwickler Schritt für Schritt durch den gesamten Google Play- und AdMob-Release – mit Checklisten, visuellem Flow-Baum, Terminkalender und kompakten Leitfäden.',
+          en: 'Plan, track, and launch with confidence: ReleasePilot guides Android developers step by step through Google Play and AdMob releases — with structured checklists, a visual workflow graph, release calendar, and concise guides.'
+        },
+        features: {
+          de: [
+            'Interaktive Release-Checklisten für Google Play, geschlossene Tests (14 Tage) & AdMob',
+            'Visueller Flow-Baum für Phasen, Abhängigkeiten & Meilensteine',
+            'Release-Kalender für Testzeiträume, Deadlines & Launch-Termine',
+            'Multi-App-Übersicht & integrierter Leitfaden mit Schritt-für-Schritt-Erklärungen'
+          ],
+          en: [
+            'Interactive release checklists for Google Play, closed testing (14 days) & AdMob',
+            'Visual workflow tree for phases, dependencies & milestones',
+            'Release calendar for testing windows, deadlines & launch dates',
+            'Multi-app overview & built-in guide with step-by-step explanations'
+          ]
+        }
       }
     ];
 
@@ -2869,6 +2912,42 @@
             ]},
             { tag: 'Offline Cache', cards: [
               { title: '❄️ Reliable Even in Snowstorms', badge: 'Ready', sub: 'Cached warm spots always accessible', bar: 95 }
+            ]}
+          ]
+        }
+      },
+      releasepilot: {
+        tabs: { de: ['Workflow', 'Flow-Baum', 'Kalender', 'Leitfaden'], en: ['Workflow', 'Flow Tree', 'Calendar', 'Guide'] },
+        icons: ['✅', '🔀', '📅', '📘'],
+        sections: {
+          de: [
+            { tag: 'Release-Fortschritt · 75%', cards: [
+              { title: '🚀 Geschlossener Test (14 Tage)', badge: '18 / 24 Schritte', sub: 'Genau im Zeitplan · Nächster Schritt: Store-Check', bar: 75 },
+              { title: '🛡️ AdMob & app-ads.txt Check', badge: 'Erledigt', sub: 'Verknüpfung & Einwilligung geprüft', bar: 100 }
+            ]},
+            { tag: 'Visueller Flow-Baum', cards: [
+              { title: '🔀 Beta-Phase → Store-Check → Launch', badge: 'Aktiv', sub: 'Alle Abhängigkeiten & Meilensteine auf einen Blick', bar: 82 }
+            ]},
+            { tag: 'Release-Kalender', cards: [
+              { title: '📅 Launch-Fenster geplant', badge: 'Countdown', sub: '14-Tage-Testlauf & Review-Termine im Blick', bar: 88 }
+            ]},
+            { tag: 'Integrierter Leitfaden', cards: [
+              { title: '📘 Schritt-für-Schritt-Erklärungen', badge: 'Play & AdMob', sub: 'Kompakte Hilfen zu jedem Release-Schritt', bar: 94 }
+            ]}
+          ],
+          en: [
+            { tag: 'Release Progress · 75%', cards: [
+              { title: '🚀 Closed Testing (14 Days)', badge: '18 / 24 Steps', sub: 'Right on schedule · Next: Store Review Check', bar: 75 },
+              { title: '🛡️ AdMob & app-ads.txt Check', badge: 'Done', sub: 'Verification & consent setup complete', bar: 100 }
+            ]},
+            { tag: 'Visual Workflow Tree', cards: [
+              { title: '🔀 Beta Phase → Store Check → Launch', badge: 'Active', sub: 'All dependencies & milestones at a glance', bar: 82 }
+            ]},
+            { tag: 'Release Calendar', cards: [
+              { title: '📅 Launch Window Scheduled', badge: 'Countdown', sub: 'Track 14-day closed testing & review dates', bar: 88 }
+            ]},
+            { tag: 'Built-in Guide', cards: [
+              { title: '📘 Step-by-Step Explanations', badge: 'Play & AdMob', sub: 'Concise guidance for every release step', bar: 94 }
             ]}
           ]
         }
